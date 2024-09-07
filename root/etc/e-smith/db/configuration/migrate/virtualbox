@@ -1,0 +1,8 @@
+{
+    my $rec = $DB->get('vboxweb-service') || $DB->new_record('vboxweb-service', {type => 'service'});
+    if (not exists $rec{'password'}) {
+        my @allowed = ('a'..'z', 'A'..'Z', 0..9);
+        my $pass = join '', map $allowed[rand @allowed], 0..32;
+        my $updateconfig = $rec->set_prop('password', $pass);
+    }
+}

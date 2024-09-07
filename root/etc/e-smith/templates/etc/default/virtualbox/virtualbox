@@ -1,0 +1,14 @@
+{
+    $vboxwebuser = (${'vboxweb-service'}{'user'} || 'vbox');
+    $vboxwebaccess = (${'vboxweb-service'}{'access'} || 127.0.0.1);
+    $vboxwebTCPPort = (${'vboxweb-service'}{'TCPPort'} || 18083);
+    
+    $OUT .=<<_VBOX
+VBOXWEB_USER=$vboxwebuser
+VBOXWEB_HOST=$vboxwebaccess
+VBOXWEB_PORT=$vboxwebTCPPort
+VBOXWEB_LOGFILE=/var/log/virtualbox/vboxweb.log
+INSTALL_DIR=/usr/lib/virtualbox
+_VBOX
+
+}
