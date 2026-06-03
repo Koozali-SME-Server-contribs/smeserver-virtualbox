@@ -2,7 +2,8 @@
 
 # Download and install the Oracle VM VirtualBox Extension Pack for the currently installed version of virtualbox
 
-vboxver=$(/usr/bin/vboxmanage --version)
+#if  module has failed to build a warning needs to be removed from output
+vboxver=$(/usr/bin/vboxmanage --version|grep -E '^[0-9].*')
 vboxver="${vboxver%r*}"
 extver=$(/usr/bin/vboxmanage list extpacks | grep Version)
 extver="${extver#*:}"

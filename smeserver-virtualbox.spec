@@ -1,7 +1,7 @@
 %define name smeserver-virtualbox
-%define version 5.2
-%define release 6
-%define rpmver 5.2
+%define version 7.2
+%define release 7
+%define rpmver 7.2
 Summary: smserver rpm to install VirtualBox
 Name: %{name}
 Version: %{version}
@@ -14,16 +14,19 @@ BuildRoot: %{_tmppath}/%{name}-buildroot
 Prefix: %{_prefix}
 BuildArchitectures: noarch
 BuildRequires: smeserver-devtools
-Requires: smeserver-release >= 10.0
-Requires: VirtualBox-5.2
-Requires: kernel-devel
+Requires: smeserver-release >= 11
+Requires: VirtualBox-7.2
+Requires: kernel-devel kernel-headers
 Requires: gcc
 AutoReqProv: no
 
 %description
-smserver rpm to install VirtualBox-5.2
+smserver rpm to install VirtualBox
 
 %changelog
+* Tue Jun 02 2026 Jean-Philippe Pialasse <jpp@koozali.org> 5.2-7.sme
+- upgrade to VB 7.2
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 5.2-6.sme
 - Fix e-smith references in smeserver-virtualbox [SME: 12732]
 
