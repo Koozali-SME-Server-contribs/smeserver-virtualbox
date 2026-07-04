@@ -1,6 +1,6 @@
 %define name smeserver-virtualbox
 %define version 7.2
-%define release 7
+%define release 8
 %define rpmver 7.2
 Summary: smserver rpm to install VirtualBox
 Name: %{name}
@@ -24,7 +24,10 @@ AutoReqProv: no
 smserver rpm to install VirtualBox
 
 %changelog
-* Tue Jun 02 2026 Jean-Philippe Pialasse <jpp@koozali.org> 5.2-7.sme
+* Sat Jul 04 2026 Trevor Batley <trevorb@koozali.org> 7.2-8.sme
+- move backup of /opt/vbox to smeserver-phpvirtualbox pkg [SME: 13565]
+
+* Tue Jun 02 2026 Jean-Philippe Pialasse <jpp@koozali.org> 7.2-7.sme
 - upgrade to VB 7.2
 
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 5.2-6.sme
