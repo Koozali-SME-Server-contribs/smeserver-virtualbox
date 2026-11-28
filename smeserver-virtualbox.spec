@@ -1,6 +1,6 @@
 %define name smeserver-virtualbox
 %define version 7.2
-%define release 9
+%define release 8
 %define rpmver 7.2
 Summary: smserver rpm to install VirtualBox
 Name: %{name}
